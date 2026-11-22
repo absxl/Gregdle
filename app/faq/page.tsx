@@ -44,11 +44,11 @@ const COLUMNS: { name: string; how: string; values: string }[] = [
 const FAQS: { q: string; a: string }[] = [
   {
     q: "How do I play?",
-    a: "Every day at 00:00 UTC one machine is hidden. Type any machine from the 209 in the pool and submit — the grid compares your guess with the answer attribute by attribute. Green = exact match, amber = partial overlap, arrows = the answer is higher/lower (or bigger/smaller). Win by guessing the exact machine in as few tries as you can.",
+    a: "Every day at 00:00 UTC one machine is hidden. Type any machine from the 209 in the pool and submit — the grid compares your guess with the answer attribute by attribute. Green = exact match, amber = partial overlap, arrows = the answer is higher/lower (or bigger/smaller). Win by guessing the exact machine in as few tries as you can. Machines the wiki marks as deprecated (replaced in newer GTNH versions, like the Industrial Material Press in 2.9) can still be guessed, but are never the hidden answer.",
   },
   {
     q: "What's the difference between Easy and Hard?",
-    a: "Easy uses a friendlier pool of everyday machines, gives you a search box with suggestions, and unlocks hints after 4 and 8 wrong guesses (the first hint shows the machine's texture). Hard draws from all machines, hides hints entirely, and has no suggestion list — type a name and it's auto-corrected to the closest match if you're close enough.",
+    a: "Easy uses a friendlier pool of everyday machines, gives you a search box with suggestions, and unlocks hints after 4 and 8 wrong guesses (the first hint shows the machine's texture). Hard draws from all non-deprecated machines, hides hints entirely, and has no suggestion list — type a name and it's auto-corrected to the closest match if you're close enough.",
   },
   {
     q: "How are the machine categories decided?",

@@ -5,6 +5,7 @@
  */
 
 import { originOrFallback } from "@/lib/site";
+import { currentStreak } from "./streak";
 
 const PREFIX = "gregdle:v1";
 
@@ -147,7 +148,12 @@ export function dailyStats(datasetKey: string, difficulty: "easy" | "hard"): Dai
     }
     stats.maxStreak = Math.max(stats.maxStreak, streak);
   }
-  stats.currentStreak = streak;
+  // D51: the loop above only feeds maxStreak — the current streak is the
+  // leading run, computed by the shared helper (kept alive through today).
+  stats.currentStreak = currentStreak(
+    finished.filter((g) => g.status === "won").map((g) => g.date),
+    utcDateToday(),
+  );
   return stats;
 }
 

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { computeProfileStats, type ProfileResultRow } from "@/lib/game/profile";
+import { utcDateToday } from "@/lib/game/local-state";
 import { StreakFire } from "@/components/game/StreakFire";
 import { CopyTagButton, SocialLinks } from "@/components/profile/ProfileIdentity";
 import { Lightbox } from "@/components/ui/Lightbox";
@@ -66,8 +67,9 @@ export default async function ProfilePage(props: { params: Promise<{ name: strin
   if (!data?.profile) notFound();
 
   const joined = new Date(data.profile.joined).toISOString().slice(0, 10);
-  const easy = computeProfileStats(data.results.filter((r) => r.difficulty === "easy"));
-  const hard = computeProfileStats(data.results.filter((r) => r.difficulty === "hard"));
+  const today = utcDateToday();
+  const easy = computeProfileStats(data.results.filter((r) => r.difficulty === "easy"), today);
+  const hard = computeProfileStats(data.results.filter((r) => r.difficulty === "hard"), today);
   const total = {
     played: easy.played + hard.played,
     wins: easy.wins + hard.wins,
@@ -171,6 +173,22 @@ export default async function ProfilePage(props: { params: Promise<{ name: strin
           </span>
           <span className="text-xs font-bold uppercase tracking-wider text-muted">
             Best streaks E/H
+          </span>
+        </div>
+        <div className="flex flex-col items-center gap-1 text-center">
+          <span className="font-pixel text-4xl leading-none tabular-nums">
+            {easy.avgGuesses ?? "—"}
+          </span>
+          <span className="text-xs font-bold uppercase tracking-wider text-muted">
+            Avg guesses E
+          </span>
+        </div>
+        <div className="flex flex-col items-center gap-1 text-center">
+          <span className="font-pixel text-4xl leading-none tabular-nums">
+            {hard.avgGuesses ?? "—"}
+          </span>
+          <span className="text-xs font-bold uppercase tracking-wider text-muted">
+            Avg guesses H
           </span>
         </div>
       </section>

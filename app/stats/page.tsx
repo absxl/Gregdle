@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { dailyStats, endlessStats, utcDateToday, type DailyStats } from "@/lib/game/local-state";
+import { currentStreak } from "@/lib/game/streak";
 import type { DatasetKey } from "@/lib/datasets";
 import { datasetLabel } from "@/lib/datasets";
 import { AdSlot } from "@/components/ads/AdSlot";
@@ -23,7 +24,7 @@ interface ServerRow {
   hints_used: number;
 }
 
-function serverStats(rows: ServerRow[]): DailyStats {
+function serverStats(rows: ServerRow[], today: string): DailyStats {
   const finished = rows.filter((r) => r.won).sort((a, b) => (a.date < b.date ? 1 : -1));
   const stats: DailyStats = {
     played: rows.length,
@@ -47,7 +48,9 @@ function serverStats(rows: ServerRow[]): DailyStats {
     expectDate = d.toISOString().slice(0, 10);
     stats.maxStreak = Math.max(stats.maxStreak, streak);
   }
-  stats.currentStreak = streak;
+  // D51: the loop above only feeds maxStreak — the current streak is the
+  // leading run, computed by the shared helper.
+  stats.currentStreak = currentStreak(finished.map((r) => r.date), today);
   return stats;
 }
 
@@ -86,13 +89,14 @@ export default function StatsPage() {
         .eq("mode", "daily");
       if (!rows) return;
       const typed = rows as ServerRow[];
+      const today = utcDateToday();
 
       setAccount({
         easy: typed.some((r) => r.difficulty === "easy")
-          ? serverStats(typed.filter((r) => r.difficulty === "easy"))
+          ? serverStats(typed.filter((r) => r.difficulty === "easy"), today)
           : null,
         hard: typed.some((r) => r.difficulty === "hard")
-          ? serverStats(typed.filter((r) => r.difficulty === "hard"))
+          ? serverStats(typed.filter((r) => r.difficulty === "hard"), today)
           : null,
       });
     });
