@@ -193,3 +193,90 @@ preserved); it stays in the Supabase redirect allow-list during the transition. 
 "MY SITE" link and contact email were removed from the UI. localStorage `gregdle:v1:` keys and
 `__GREGDLE_*__` globals are untouched — no user data impact. The bottom-right announcement
 advertises the move (static dismiss key `gregdle:v1:release-seen:domain-move`).
+
+## D46 — Ads disclosure + Google CMP (2026-11-11, user decision)
+
+AdSense went live earlier (never logged): `NEXT_PUBLIC_ADSENSE_CLIENT` worker var gates the
+loader script in `app/layout.tsx`, four `AdSlot` surfaces (home, stats, play-bottom,
+result-modal), `public/ads.txt` shipped via local deploy and kept out of git history. This
+entry covers the disclosure pass. Google's program policies require a privacy-policy
+disclosure of ad cookies regardless, and EU/UK visitors additionally require a certified
+consent banner for ads to serve — Google's own free CMP was chosen. The privacy policy's
+Advertising section (which previously promised this update before ads went live) now
+discloses AdSense, cookie usage, the consent message, and opt-outs (Google Ads Settings,
+aboutads.info, youronlinechoices.eu, Google's Privacy Policy); the stated reason for ads is
+covering hosting + the gregdle.party domain. The FAQ "Is it free? Any ads?" answer matches.
+For consent, the GDPR and US-states messages were published in AdSense → Privacy & messaging;
+per the dashboard they are served automatically through the existing AdSense loader script —
+no separate CMP snippet or worker var needed (a `NEXT_PUBLIC_ADSENSE_CMP_SRC` wiring was
+briefly added and removed once that was confirmed). The loader sits in the root layout, so
+consent is offered on every page, and Google reads the TCF string on its side — no code
+gating needed.
+
+## D50 — Past-days leaderboards (2026-11-11, user-approved)
+
+The leaderboard Daily tab can now show any past day, not just today. The data layer
+already supported it: the `leaderboard_daily` view ranks per `(dataset, difficulty, date)`
+and `global_daily_stats` is date-keyed, so no migration was needed — the feature threads a
+validated `?date=YYYY-MM-DD` searchParam through `app/leaderboard/page.tsx` (invalid or
+future dates silently fall back to today; the URL is user-editable). The date helpers live
+in `lib/game/leaderboard-dates.ts` (pure UTC string arithmetic, unit-tested). Navigation is
+server-rendered, no client JS and fetch-free: prev/next-day arrows (forward clamped at
+today; back unclamped — pre-launch days simply render the empty state) plus a "Today"
+quick-link when viewing a past day. A day-list dropdown was considered and dropped at user
+request; a day index built from global_daily_stats would also have undercounted, since
+stat-event ingestion stopped on 2026-11-04 (separate issue). The per-day global-stats panel
+(games played / win rate / gave up / hints / avg guesses, D40) was removed from the page at
+user request: with ingestion stalled it existed only for 2026-11-04, rendering one odd
+one-day panel instead of a consistent feature. The "Today" tab was renamed
+"Daily" (URL param stays `tab=today` for link
+stability); the all-time Best players tab is unaffected and its links drop the date param.
+The home page "Top players today" preview stays today-only — it links to /leaderboard for
+history. Each date gets its own fetch-cache entry (URL-keyed, revalidate 60), so per-day
+caching composes with the param.
+
+## D51 — Current-streak semantics fix (2026-11-22, user-approved)
+
+The profile fire tiles (Easy/Hard streak) never updated: `computeProfileStats`
+walked wins newest-first but on a gap reset the counter to 1 and kept scanning,
+so `currentStreak` ended up as the run containing the OLDEST wins — e.g. 4
+consecutive win days (11-18..11-21) displayed as 2 because an older two-day run
+sat at the end of the array. The same broken pattern existed in
+`local-state.ts` `dailyStats()` (local /stats fire badge) and
+`app/stats/page.tsx` `serverStats()`. The loops were correct for `maxStreak`,
+which is why the "Best streaks" tile looked fine while the fire tiles froze.
+
+Fix: a shared pure helper `currentStreak(winDates, today)` in
+`lib/game/streak.ts` — the leading run of consecutive UTC win days (deduped),
+alive only while the newest win is today or yesterday; a run whose newest win
+is 2+ days old is already dead. All three call sites now use it for
+`currentStreak` and keep their loops solely for `maxStreak`;
+`computeProfileStats` gained a required `today` param (callers pass
+`utcDateToday()`). Semantics approved by the user: playing today and LOSING is
+not special-cased — the tile keeps showing yesterday's run, and the loss
+breaks the chain via the anchor at the next midnight. No data changed anywhere;
+streaks were always computed per request, so values self-correct on deploy.
+
+## D52 — Deprecated machines excluded from answer pools (2026-11-22, user-approved)
+
+Prompt: the 2026-11-22 hard daily was the Industrial Material Press, which the
+wiki banner marks deprecated in GTNH 2.9 (replaced by the Industrial Bending
+Machine + Industrial Forming Press). Decision: machines carrying the wiki
+"Deprecated!" banner are never the daily/endless answer (easy and hard), but
+stay guessable and in the /machines catalog — entries are flagged, never
+deleted, so past days' answers still resolve and nothing in game_results is
+affected.
+
+Implementation: `parseDeprecation()` in the normalizer reads the banner table
+in the cached wiki HTML and emits `attributes.deprecated` / `attributes.replacedBy`
+(schema extended accordingly; the fields ride into the DB inside the attributes
+jsonb — no column change). `dailyPool()` filters flagged entries from both
+pools. Migration 0022 redefines `generate_daily_answers` with the same filter
+in the main pick and the exhausted-pool fallback, then deletes future
+(`date > current_date`) `daily_answers` rows booking the six affected machines
+and regenerates them — PREREQUISITE: re-run `pipeline/seed-supabase.ts` before
+applying, or the regeneration could re-pick a flagged machine. Today's rows are
+untouched, so the live IMP daily stands. The six: cyclotron, fluid-shaper,
+industrial-material-press, mega-electric-blast-furnace (easy), mega-vacuum-freezer
+(easy), steam-oven. Pool sizes: easy 43 → 41, hard 209 → 203. FAQ copy updated
+(guess space stays "209"; answer pools exclude deprecated).
