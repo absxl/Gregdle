@@ -55,12 +55,19 @@ export const machineEntrySchema = z.object({
     functionCategory: z.enum(FUNCTION_CATEGORIES),
     /** The wiki's specific Machine Type, shown as a tooltip (D19). */
     functionTypeRaw: z.string().min(1),
-    /** Energy hatch requirements (proxy for energy input). */
+    /** Energy hatch requirements (energy input). */
     energyHatches: z.string().nullable(),
+    /** Dynamo hatch requirements (energy output; generators, transformers). */
+    dynamoHatches: z.string().nullable(),
     /** Extra requirements mentioned by the infobox (overclocks etc.). */
     extras: z.array(z.string()).default([]),
     /** Raw pollution value if stated (per second). */
     pollution: z.number().nullable(),
+    /** Wiki banner marks the machine deprecated/replaced (D52; e.g. GTNH 2.9).
+     *  Excluded from daily/endless answer pools, still guessable. */
+    deprecated: z.boolean().optional(),
+    /** Replacement machine name(s) parsed from the deprecation banner. */
+    replacedBy: z.string().optional(),
   }),
   /** Normalizer could not confidently fill a field; needs human review. */
   flagged: z.boolean().default(false),

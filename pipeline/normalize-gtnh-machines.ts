@@ -1,5 +1,6 @@
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import { machineDatasetSchema, machineTierSchema, type MachineEntry } from "./schema";
 import { mapFunctionType } from "./function-categories";
 
@@ -189,14 +190,43 @@ function difficultyHeuristic(entry: Omit<MachineEntry, "difficulty">): "easy" | 
 
 
 /**
- * Energy hatch normalization (D47): "N/A" / "n/a" variants become null so
- * they compare equal to machines with no energy hatch at all (steam age).
+ * Energy/dynamo hatch normalization (D47, D49): "N/A" / "n/a" variants become
+ * null so they compare equal to machines with no hatch at all (steam age),
+ * and "Standard" is unified into "Regular" (same hatch, wiki wording varies).
  */
-function normalizeEnergy(value: string | undefined): string | null {
+export function normalizeEnergy(value: string | undefined): string | null {
   if (!value) return null;
   const trimmed = value.trim();
   if (/^n\/a$/i.test(trimmed) || /^not applicable$/i.test(trimmed)) return null;
+  if (/^standard$/i.test(trimmed)) return "Regular";
   return trimmed;
+}
+
+/**
+ * Overclock normalization (D49): "n/a" means no overclocking info — drop the
+ * tag entirely so those machines match machines with no extras at all.
+ */
+export function normalizeOverclocks(value: string | undefined): string | null {
+  if (!value) return null;
+  const trimmed = value.trim();
+  if (/^n\/a$/i.test(trimmed) || /^not applicable$/i.test(trimmed)) return null;
+  return trimmed.toLowerCase();
+}
+
+/**
+ * Deprecation detection (D52): the wiki marks replaced machines with a
+ * "Deprecated!" banner table right above the infobox — "The X is replaced by
+ * the Y in/on GTNH 2.9.". Returns the replacement names when the banner states
+ * them (not every banner does).
+ */
+export function parseDeprecation(html: string): { deprecated: boolean; replacedBy?: string } {
+  const idx = html.indexOf("Deprecated!");
+  if (idx === -1) return { deprecated: false };
+  // Banner text follows the marker inside the same table cell; a short window
+  // covers it without leaking unrelated page body into the match.
+  const window = stripTags(html.slice(idx, idx + 1000));
+  const m = window.match(/replaced by (?:the )?(.+?)\s+(?:in|on)\s+GTNH\s+[\d.]+/i);
+  return { deprecated: true, ...(m ? { replacedBy: m[1] } : {}) };
 }
 
 async function main() {
@@ -244,6 +274,8 @@ async function main() {
     const structure = classifyStructure(size.size, machineType);
     const approximateSize = size.approximate === true;
     const functionMap = mapFunctionType(machineType);
+    const overclocks = normalizeOverclocks(bySource.overclocks);
+    const deprecation = parseDeprecation(html);
     const base: Omit<MachineEntry, "difficulty"> = {
       id,
       name,
@@ -258,13 +290,16 @@ async function main() {
         functionCategory: functionMap.category,
         functionTypeRaw: machineType,
         energyHatches: normalizeEnergy(bySource.energyHatches),
+        dynamoHatches: normalizeEnergy(bySource.dynamoHatches),
         extras: [
-          ...(bySource.overclocks ? [`overclocks: ${bySource.overclocks.toLowerCase()}`] : []),
+          ...(overclocks ? [`overclocks: ${overclocks}`] : []),
           ...(bySource.other ? [bySource.other.toLowerCase()] : []),
         ],
         pollution: bySource.pollution
           ? Number(bySource.pollution.replace(/[^\d.]/g, "")) || null
           : null,
+        ...(deprecation.deprecated ? { deprecated: true } : {}),
+        ...(deprecation.replacedBy ? { replacedBy: deprecation.replacedBy } : {}),
       },
       flagged: approximateSize,
       ...(approximateSize
@@ -300,8 +335,9 @@ async function main() {
   });
 
   await writeFile(OUT_FILE, JSON.stringify(dataset, null, 2) + "\n", "utf8");
+  const deprecated = entries.filter((e) => e.attributes.deprecated).length;
   console.log(
-    `OK: ${entries.length} machines -> ${path.relative(ROOT, OUT_FILE)} (overrides applied: ${overridden})`,
+    `OK: ${entries.length} machines -> ${path.relative(ROOT, OUT_FILE)} (overrides applied: ${overridden}, deprecated: ${deprecated})`,
   );
   console.log(`Flagged for review: ${flagged.length}`);
   for (const f of flagged) console.log(`  ! ${f.name}: ${f.reason}`);
@@ -311,7 +347,11 @@ async function main() {
   }
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+// Only run when executed directly (pnpm tsx pipeline/normalize-gtnh-machines.ts),
+// not when the pure helpers are imported by tests.
+if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

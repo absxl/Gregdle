@@ -1,7 +1,7 @@
 {
   "dataset": "gtnh:machines",
   "snapshotVersion": "GTNH 2.9 (wiki default render, 2026-11-03)",
-  "scrapedAt": "2026-11-10T21:31:15.654Z",
+  "scrapedAt": "2026-11-22T11:48:12.697Z",
   "source": "https://wiki.gtnewhorizons.com",
   "entries": [
     {
@@ -23,9 +23,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Purification Unit",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -49,9 +48,8 @@
         "functionCategory": "power-infrastructure",
         "functionTypeRaw": "Active Transformer",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Any",
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -75,9 +73,8 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Essentia Smeltery",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -101,6 +98,7 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "Assembly Line",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: unique",
           "papercraft model"
@@ -129,9 +127,8 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Coke Oven",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": 80
       },
       "flagged": false
@@ -155,6 +152,7 @@
         "functionCategory": "farming-breeding",
         "functionTypeRaw": "Algae Farm",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: unique"
         ],
@@ -181,6 +179,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Fluid Alloy Cooker",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -207,9 +206,8 @@
         "functionCategory": "farming-breeding",
         "functionTypeRaw": "Bee Housing",
         "energyHatches": "Optional Alveary Transmission",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -233,6 +231,7 @@
         "functionCategory": "storage-logistics",
         "functionTypeRaw": "Packager, Unpackager",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -259,6 +258,7 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "Assembly Line",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect",
           "papercraft model"
@@ -287,6 +287,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Bacterial Vat",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -313,9 +314,8 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "Beam Crafter",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -339,9 +339,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Beam Splitter",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -365,9 +364,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Beam Stabilizer",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -391,6 +389,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Brewery",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -417,6 +416,7 @@
         "functionCategory": "extraction",
         "functionTypeRaw": "Rock Breaker",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -443,9 +443,8 @@
         "functionCategory": "storage-logistics",
         "functionTypeRaw": "Entangled Condensate Storage",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -469,9 +468,8 @@
         "functionCategory": "storage-logistics",
         "functionTypeRaw": "Condensate Entangler, Input Hatch",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -495,9 +493,8 @@
         "functionCategory": "storage-logistics",
         "functionTypeRaw": "Storage Bus",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -521,9 +518,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Observation Array",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -547,9 +543,8 @@
         "functionCategory": "storage-logistics",
         "functionTypeRaw": "Input Bus, Output Bus",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -573,9 +568,8 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Blast Furnace",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": 200
       },
       "flagged": false
@@ -599,9 +593,8 @@
         "functionCategory": "extraction",
         "functionTypeRaw": "Charcoal Pile Igniter",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": 100
       },
       "flagged": true,
@@ -626,6 +619,7 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "Circuit Assembler",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -653,9 +647,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Purification Unit",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -679,6 +672,7 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Cleanroom",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -706,9 +700,8 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Coke Oven",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": 10
       },
       "flagged": false
@@ -732,6 +725,7 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Fusion Reactor",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -758,6 +752,7 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "High-Capacity Component Assembler",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: mixed"
         ],
@@ -784,6 +779,7 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Concrete Backfiller",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -810,9 +806,8 @@
         "functionCategory": "power-infrastructure",
         "functionTypeRaw": "Coolant Tower",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -836,6 +831,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Vacuum Freezer",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -861,11 +857,14 @@
         },
         "functionCategory": "utility-special",
         "functionTypeRaw": "Particle Accelerator",
-        "energyHatches": "Standard",
+        "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
-        "pollution": null
+        "pollution": null,
+        "deprecated": true,
+        "replacedBy": "Large Hadron Collider"
       },
       "flagged": false
     },
@@ -888,6 +887,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Distillery",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -915,9 +915,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Data Bank",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -941,9 +940,8 @@
         "functionCategory": "storage-logistics",
         "functionTypeRaw": "Decay Warehouse",
         "energyHatches": "Regular",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -967,9 +965,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Geothermal Heat Pump",
         "energyHatches": "Regular",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -993,6 +990,7 @@
         "functionCategory": "part-fabrication",
         "functionTypeRaw": "Implosion Compressor",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -1019,6 +1017,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Digester",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -1045,6 +1044,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Plasma Forge",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: mixed"
         ],
@@ -1071,6 +1071,7 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Extractor",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -1097,6 +1098,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Dissolution Tank",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -1123,6 +1125,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Distillery",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect",
           "papercraft model"
@@ -1151,6 +1154,7 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "Fusion Crafter",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: mixed"
         ],
@@ -1177,9 +1181,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Chaos Reactor",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -1204,9 +1207,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Drone Centre",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -1230,9 +1232,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Dyson Swarm",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Laser",
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -1256,9 +1257,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Air Filter",
         "energyHatches": "Regular",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -1282,6 +1282,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Blast Furnace",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect",
           "papercraft model"
@@ -1309,6 +1310,7 @@
         "functionCategory": "part-fabrication",
         "functionTypeRaw": "Implosion Compressor",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -1335,6 +1337,7 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Replicator",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -1361,9 +1364,8 @@
         "functionCategory": "extraction",
         "functionTypeRaw": "Miner",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -1388,6 +1390,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Vacuum Freezer",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -1414,9 +1417,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Restorer",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -1439,7 +1441,8 @@
         },
         "functionCategory": "utility-special",
         "functionTypeRaw": "Wiki Fabricator",
-        "energyHatches": "Standard",
+        "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -1466,6 +1469,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Fluid Solidifier",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: unique"
         ],
@@ -1492,6 +1496,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Blast Furnace",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: mixed"
         ],
@@ -1518,9 +1523,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Combustion Generator",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Regular, 4A",
+        "extras": [],
         "pollution": 3840
       },
       "flagged": false
@@ -1544,6 +1548,7 @@
         "functionCategory": "farming-breeding",
         "functionTypeRaw": "Powered Spawner",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -1570,9 +1575,8 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Heat Exchanger",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -1596,9 +1600,8 @@
         "functionCategory": "farming-breeding",
         "functionTypeRaw": "Crop Farm",
         "energyHatches": "Regular",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -1622,9 +1625,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Purification Unit",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -1648,6 +1650,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Chemical Plant",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -1674,6 +1677,7 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Spacetime Manipulator",
         "energyHatches": null,
+        "dynamoHatches": null,
         "extras": [
           "overclocks: unique"
         ],
@@ -1700,9 +1704,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Purification Unit",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -1726,6 +1729,7 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Flotation Cell",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -1752,9 +1756,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Nuclear Reactor",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -1777,11 +1780,14 @@
         },
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Fluid Solidifier",
-        "energyHatches": "Standard",
+        "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
-        "pollution": null
+        "pollution": null,
+        "deprecated": true,
+        "replacedBy": "Mass Solidifier"
       },
       "flagged": true,
       "flagReason": "approximate size (wiki states a range, minimum used: 5 x 9-33 x 5)"
@@ -1805,6 +1811,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Stellar Forge",
         "energyHatches": null,
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -1831,9 +1838,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Alchemy Catalyst mana pool",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -1857,9 +1863,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Conjuration Catalyst mana pool",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -1883,6 +1888,7 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Fusion Reactor",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -1909,9 +1915,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Purification Unit",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -1935,9 +1940,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Breeder Reactor",
         "energyHatches": "Regular",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -1961,6 +1965,7 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Compressor",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -1987,6 +1992,7 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "Laser Engraver",
         "energyHatches": "Regular, Multi-Amp",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2013,6 +2019,7 @@
         "functionCategory": "part-fabrication",
         "functionTypeRaw": "Implosion Compressor",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2039,6 +2046,7 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Chisel",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2065,9 +2073,8 @@
         "functionCategory": "farming-breeding",
         "functionTypeRaw": "Apiary",
         "energyHatches": "Regular",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -2091,6 +2098,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Arc Furnace",
         "energyHatches": "Regular, Multi-Amp",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: unique"
         ],
@@ -2117,6 +2125,7 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Autoclave",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2143,6 +2152,7 @@
         "functionCategory": "part-fabrication",
         "functionTypeRaw": "Bending Machine",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2169,6 +2179,7 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Centrifuge",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2195,6 +2206,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Chemical Bath",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2221,6 +2233,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Coke Oven",
         "energyHatches": "Regular, Multi-Amp",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2248,6 +2261,7 @@
         "functionCategory": "part-fabrication",
         "functionTypeRaw": "Cutting Machine",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2274,6 +2288,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Electrolyzer",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2300,6 +2315,7 @@
         "functionCategory": "part-fabrication",
         "functionTypeRaw": "Extruder",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2326,6 +2342,7 @@
         "functionCategory": "farming-breeding",
         "functionTypeRaw": "Industrial Crop Cultivator",
         "energyHatches": "Regular, Multi-Amp",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2353,6 +2370,7 @@
         "functionCategory": "part-fabrication",
         "functionTypeRaw": "Forming Press",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2378,11 +2396,14 @@
         },
         "functionCategory": "part-fabrication",
         "functionTypeRaw": "Bending Machine, Forming Press",
-        "energyHatches": "Standard",
+        "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
-        "pollution": 480240
+        "pollution": 480240,
+        "deprecated": true,
+        "replacedBy": "Industrial Bending Machine and Industrial Forming Press"
       },
       "flagged": false
     },
@@ -2405,6 +2426,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Mixer",
         "energyHatches": "Regular, Multi-Amp",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2431,6 +2453,7 @@
         "functionCategory": "part-fabrication",
         "functionTypeRaw": "Lathe",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2457,6 +2480,7 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Forge Hammer",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2483,6 +2507,7 @@
         "functionCategory": "part-fabrication",
         "functionTypeRaw": "Wiremill",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2509,9 +2534,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Ore Processor",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -2535,6 +2559,7 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Grinding Machine",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -2561,9 +2586,8 @@
         "functionCategory": "power-infrastructure",
         "functionTypeRaw": "Energy Storage",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Any",
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -2588,9 +2612,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Boiler",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": 2004008001600
       },
       "flagged": false
@@ -2614,6 +2637,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Chemical Reactor",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -2640,9 +2664,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Combustion Generator",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Regular, 4A",
+        "extras": [],
         "pollution": 480
       },
       "flagged": false
@@ -2666,6 +2689,7 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Compressor",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2692,6 +2716,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Essentia Smeltery",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -2719,6 +2744,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Fluid Extractor",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2745,9 +2771,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Gas Turbine",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Regular, 4A",
+        "extras": [],
         "pollution": 300
       },
       "flagged": false
@@ -2771,6 +2796,7 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Particle Accelerator, Particle Collider",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: unique"
         ],
@@ -2797,9 +2823,8 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Heat Exchanger",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -2823,9 +2848,8 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "Molecular Assembler",
         "energyHatches": "Regular",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -2849,9 +2873,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Naquadah Reactor",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Any",
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -2875,9 +2898,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Acid Generator",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Any",
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -2901,9 +2923,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Plasma Turbine",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Regular, 4A",
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -2927,6 +2948,7 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "Assembler",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -2953,9 +2975,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Semifluid Generator",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Regular, 4A",
+        "extras": [],
         "pollution": 1280
       },
       "flagged": false
@@ -2979,6 +3000,7 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Sifter",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3005,9 +3027,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Steam Turbine",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Regular, 4A",
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -3031,6 +3052,7 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Thermal Centrifuge",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3057,6 +3079,7 @@
         "functionCategory": "part-fabrication",
         "functionTypeRaw": "Cable Coater",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3083,9 +3106,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Particle Accelerator",
         "energyHatches": "Regular",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -3110,9 +3132,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Reactor",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Regular, 4A",
+        "extras": [],
         "pollution": 4000
       },
       "flagged": false
@@ -3136,6 +3157,7 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Electromagnetic Separator, Polarizer",
         "energyHatches": "Regular, Multi-Amp",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3162,9 +3184,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Mana Pool",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -3188,6 +3209,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Fluid Solidifier",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3214,6 +3236,7 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Mass Fabricator, Recycler",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -3240,9 +3263,8 @@
         "functionCategory": "storage-logistics",
         "functionTypeRaw": "Quantum Uplink",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -3266,6 +3288,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Alloy Blast Smelter",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3292,6 +3315,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Chemical Reactor",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -3318,6 +3342,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Distillery",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3345,10 +3370,13 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Electric Blast Furnace",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: mixed"
         ],
-        "pollution": 102400
+        "pollution": 102400,
+        "deprecated": true,
+        "replacedBy": "Exothermic Hearth"
       },
       "flagged": false
     },
@@ -3371,6 +3399,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Cracker",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3397,10 +3426,13 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Vacuum Freezer",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: mixed"
         ],
-        "pollution": null
+        "pollution": null,
+        "deprecated": true,
+        "replacedBy": "Endothermic Fridge"
       },
       "flagged": false
     },
@@ -3423,9 +3455,8 @@
         "functionCategory": "farming-breeding",
         "functionTypeRaw": "Microwave Grinder",
         "energyHatches": "Regular",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -3449,9 +3480,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Wormhole Generator",
         "energyHatches": "Laser",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -3475,6 +3505,7 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Molecular Transformer",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3501,9 +3532,8 @@
         "functionCategory": "farming-breeding",
         "functionTypeRaw": "Crop Farm",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -3528,6 +3558,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Furnace",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3554,6 +3585,7 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "Nanochip Assembly Complex",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -3580,6 +3612,7 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "Nanosteam Assembly Complex",
         "energyHatches": "Steam",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -3606,6 +3639,7 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Nanite Fabricator",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: mixed"
         ],
@@ -3632,6 +3666,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Naquadah Fuel Refinery",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: perfect"
         ],
@@ -3658,9 +3693,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Network Switch",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -3684,6 +3718,7 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Neutronium Compressor",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3710,9 +3745,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Nuclear Reactor",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -3737,6 +3771,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Reactor Processing Unit, Cold Trap",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3763,6 +3798,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Cracker",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3789,6 +3825,7 @@
         "functionCategory": "extraction",
         "functionTypeRaw": "Miner",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3815,6 +3852,7 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Ore Washer, Simple Washer",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3841,9 +3879,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Purification Unit",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -3867,6 +3904,7 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "Circuit Board Fabricator",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: mixed"
         ],
@@ -3893,9 +3931,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Purification Unit",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -3919,6 +3956,7 @@
         "functionCategory": "extraction",
         "functionTypeRaw": "Pump",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3945,6 +3983,7 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "Precise Assembler, Assembler",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3971,6 +4010,7 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Compressor, Neutronium Compressor",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -3996,7 +4036,8 @@
         },
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Coke Oven",
-        "energyHatches": "Standard",
+        "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -4023,9 +4064,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Quantum Computer",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -4050,6 +4090,7 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Quantum Force Transformer",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -4076,9 +4117,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Boiler",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": 20
       },
       "flagged": true,
@@ -4103,9 +4143,8 @@
         "functionCategory": "storage-logistics",
         "functionTypeRaw": "Fluid Tank",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -4130,6 +4169,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Fuel Refinery",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -4156,6 +4196,7 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Research Completer",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -4183,9 +4224,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Scanner",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4209,9 +4249,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Purification Unit",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4235,9 +4274,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Rocket Engine",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Any",
+        "extras": [],
         "pollution": 1
       },
       "flagged": false
@@ -4261,9 +4299,8 @@
         "functionCategory": "extraction",
         "functionTypeRaw": "Antimatter Forge",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4287,9 +4324,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Antimatter Generator",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Laser",
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4313,9 +4349,8 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Smeltery",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -4340,9 +4375,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Solar Tower",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -4367,9 +4401,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Gas Turbine",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Regular, 4A",
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4393,9 +4426,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Particle Source",
         "energyHatches": "Regular",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4419,9 +4451,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Space Elevator",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -4446,6 +4477,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Gas Sparge Tower",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -4472,6 +4504,7 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Centrifuge",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -4498,9 +4531,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Interdimensional Teleporter",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4524,9 +4556,8 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Mixer",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4550,9 +4581,8 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Alloy Smelter",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4576,8 +4606,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Macerator",
         "energyHatches": null,
+        "dynamoHatches": null,
         "extras": [
-          "overclocks: n/a",
           "papercraft model"
         ],
         "pollution": null
@@ -4603,9 +4633,8 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Furnace",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4629,10 +4658,11 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Furnace",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
-        "pollution": null
+        "dynamoHatches": null,
+        "extras": [],
+        "pollution": null,
+        "deprecated": true,
+        "replacedBy": "Steam Hearth"
       },
       "flagged": false
     },
@@ -4655,8 +4685,8 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Forge Hammer",
         "energyHatches": null,
+        "dynamoHatches": null,
         "extras": [
-          "overclocks: n/a",
           "papercraft model"
         ],
         "pollution": null
@@ -4682,9 +4712,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Ore Washer, Simple Washer",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4708,9 +4737,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Centrifuge",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4734,9 +4762,8 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Compressor",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4760,6 +4787,7 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Particle Accelerator",
         "energyHatches": "Any",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: unique"
         ],
@@ -4786,6 +4814,7 @@
         "functionCategory": "assembly-crafting",
         "functionTypeRaw": "Collision Chamber",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: unique"
         ],
@@ -4812,9 +4841,8 @@
         "functionCategory": "power-infrastructure",
         "functionTypeRaw": "Tesla Tower",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4838,9 +4866,8 @@
         "functionCategory": "storage-logistics",
         "functionTypeRaw": "Fluid Tank",
         "energyHatches": "Regular",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -4865,9 +4892,8 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Heat Exchanger",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4891,6 +4917,7 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Fluid Heater",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -4917,9 +4944,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "High Temperature Reactor",
         "energyHatches": "Regular",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4943,9 +4969,8 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Transcendent Mixer",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -4969,6 +4994,7 @@
         "functionCategory": "farming-breeding",
         "functionTypeRaw": "Tree Farm",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: unique"
         ],
@@ -4995,6 +5021,7 @@
         "functionCategory": "solid-processing",
         "functionTypeRaw": "Canner",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -5021,9 +5048,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Chemical Engine",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Any",
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -5047,6 +5073,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Vacuum Furnace, Dehydrator",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -5073,6 +5100,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Vacuum Freezer",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -5099,9 +5127,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Nuclear Reactor",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -5126,9 +5153,8 @@
         "functionCategory": "utility-special",
         "functionTypeRaw": "Vending Machine",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -5152,9 +5178,8 @@
         "functionCategory": "extraction",
         "functionTypeRaw": "Miner",
         "energyHatches": "Regular",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -5179,6 +5204,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Blast Furnace",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: mixed"
         ],
@@ -5205,9 +5231,8 @@
         "functionCategory": "extraction",
         "functionTypeRaw": "Water Pump",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -5231,9 +5256,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Purification Unit",
         "energyHatches": "Any",
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -5257,9 +5281,8 @@
         "functionCategory": "storage-logistics",
         "functionTypeRaw": "Water Tank",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -5283,9 +5306,8 @@
         "functionCategory": "fluid-chemical",
         "functionTypeRaw": "Heat Exchanger",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -5309,9 +5331,8 @@
         "functionCategory": "ore-processing",
         "functionTypeRaw": "Macerator",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -5335,9 +5356,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Large Gas Turbine",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Any",
+        "extras": [],
         "pollution": 4000
       },
       "flagged": false
@@ -5361,9 +5381,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Large Plasma Turbine",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Any",
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -5387,9 +5406,8 @@
         "functionCategory": "power-generation",
         "functionTypeRaw": "Large Steam Turbine",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": "Any",
+        "extras": [],
         "pollution": null
       },
       "flagged": false
@@ -5413,9 +5431,8 @@
         "functionCategory": "storage-logistics",
         "functionTypeRaw": "Fluid Tank",
         "energyHatches": null,
-        "extras": [
-          "overclocks: n/a"
-        ],
+        "dynamoHatches": null,
+        "extras": [],
         "pollution": null
       },
       "flagged": true,
@@ -5440,6 +5457,7 @@
         "functionCategory": "farming-breeding",
         "functionTypeRaw": "Fish Trap",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: imperfect"
         ],
@@ -5466,6 +5484,7 @@
         "functionCategory": "smelting-alloying",
         "functionTypeRaw": "Alloy Smelter",
         "energyHatches": "Regular",
+        "dynamoHatches": null,
         "extras": [
           "overclocks: mixed"
         ],

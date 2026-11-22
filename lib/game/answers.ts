@@ -46,7 +46,10 @@ export function dailyPool(
   entries: readonly MachineEntry[],
   difficulty: "easy" | "hard",
 ): MachineEntry[] {
-  return difficulty === "easy" ? entries.filter((e) => e.difficulty === "easy") : [...entries];
+  // D52: wiki-bannered deprecated machines (replaced in GTNH 2.9) are never
+  // the answer — still guessable, just excluded from daily/endless picks.
+  const pool = difficulty === "easy" ? entries.filter((e) => e.difficulty === "easy") : [...entries];
+  return pool.filter((e) => !e.attributes.deprecated);
 }
 
 /** Deterministic fallback pick (also used when the DB row is missing). */
