@@ -6,6 +6,9 @@
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://gregdle.party";
 
+/** Single source for the community server link (home CTA + DiscordPopup). */
+export const DISCORD_INVITE_URL = "https://discord.gg/jeM65U49Rt";
+
 declare global {
   interface Window {
     __GREGDLE_SITE_URL__?: string;
